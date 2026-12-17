@@ -1,1 +1,120 @@
 # georank-pro
+
+# 🌍 GeoRank PRO
+
+### Yerel SEO'da Yeni Bir Dönem!
+
+![WordPress](https://img.shields.io/badge/WordPress-Plugin-21759B)
+![Version](https://img.shields.io/badge/Version-5.1.1-blue)
+![License](https://img.shields.io/badge/License-Commercial-orange)
+![Developer](https://img.shields.io/badge/Developer-EB%20Portfolyo-blue)
+
+## 🚀 GeoRank PRO Nedir?
+
+GeoRank PRO, EB Portfolyo tarafından geliştirilen profesyonel bir WordPress yerel SEO yönetim yazılımıdır.
+
+Yerel SEO çalışmalarınızı, hizmet bölgelerinizi, rakip işletmelerinizi ve anahtar kelime kayıtlarınızı tek bir yönetim panelinden yönetmenizi sağlar.
+
+## ✨ Öne Çıkan Özellikler
+
+- 📍 Hizmet bölgesi haritalandırma
+- 🗺️ Google My Maps veri aktarımı
+- 📊 Manuel bölgesel sıralama kayıtları
+- 🔍 Rakip işletme takibi
+- 🎯 Anahtar kelime takibi
+- 📈 Performans karşılaştırması
+- 📋 SEO profil kontrolü
+- 📁 Proje yönetimi
+- 📑 Müşteri raporları
+- 🔐 Alan adına özel lisans sistemi
+- ⚡ Ücretli API zorunluluğu olmadan kullanım
+
+## 👥 Kimler Kullanabilir?
+
+- SEO uzmanları
+- Dijital pazarlama ajansları
+- Reklam ajansları
+- WordPress geliştiricileri
+- Web tasarımcıları
+- Freelance çalışanlar
+- Yerel işletmeler
+- Kurumsal firmalar
+
+## 🎁 7 Gün Ücretsiz Deneyin
+
+GeoRank PRO'yu satın almadan önce kendi WordPress sitenizde deneyimlemek için ücretsiz deneme lisansı talep edebilirsiniz.
+
+- Kredi kartı gerekmez.
+- Satın alma zorunluluğu yoktur.
+- Alan adına özel deneme lisansı.
+- Otomatik ücretlendirme yoktur.
+
+## 💳 Lisans Paketleri
+
+| Kullanım Süresi | Fiyat |
+| --- | --- |
+| 1 Ay | 1.500 TL |
+| 2 Ay | 2.750 TL |
+| 3 Ay | 3.750 TL |
+| 4 Ay | 4.750 TL |
+| 5 Ay | 5.500 TL |
+
+Güncel fiyatlar ve lisans seçenekleri için resmî web sitemizi ziyaret edebilirsiniz.
+
+## ⚙️ Kurulum
+
+1. Lisansınızı oluşturun.
+2. Resmî indirme merkezinden ZIP dosyasını indirin.
+3. WordPress yönetim panelinden eklentiyi yükleyin.
+4. Eklentiyi etkinleştirin.
+5. Alan adınıza özel lisans anahtarınızı girin.
+6. GeoRank PRO ile çalışmalarınıza başlayın.
+
+## 🌐 English Overview
+
+GeoRank PRO is a commercial WordPress plugin developed by EB Portfolyo for local SEO management, service area planning, manual ranking records, competitor tracking and client reporting.
+
+### Key Features
+
+- Service area mapping
+- Google My Maps export
+- Manual local ranking records
+- Competitor and keyword tracking
+- Performance comparison
+- Project management
+- Client reporting
+- Domain-based licensing
+
+A 7-day free trial is available upon request.
+
+## ⚠️ Important Information
+
+Haritalandırma noktaları şematik analiz noktalarıdır. Gerçek işletme adresleri değildir. Sıralama kayıtları manuel ölçüm verileriyle çalışır. Google sıralama artışı garanti edilmez.
+
+## 🔗 Resmî Bağlantılar
+
+- [EB Portfolyo Web Sitesi](https://www.ebportfolyo.com/)
+- [GeoRank PRO İndirme Merkezi](https://www.ebportfolyo.com/georank-indir/)
+- [WhatsApp İletişim](https://wa.me/905432525677)
+
+## 👨‍💻 Geliştirici
+
+**Erkan Bülbül**
+
+**EB PORTFOLYO / SOFTWARE**
+
+Tasarım · Markalaşma · Dijital
+
+📍 Afyonkarahisar, Türkiye
+
+📞 +90 543 252 56 77
+
+📧 ebportfolyo@ebportfolyo.com
+
+---
+
+Bu GitHub deposu ürün tanıtımı ve dokümantasyon amacıyla oluşturulmuştur. Ticari eklentinin kaynak kodları ve kurulum dosyaları bu depoda yayımlanmaz.
+
+© 2026 EB Portfolyo.
+
+**GeoRank PRO — Local SEO Intelligence**
