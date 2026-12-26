@@ -5,7 +5,7 @@
 ### Yerel SEO'da Yeni Bir Dönem!
 
 ![WordPress](https://img.shields.io/badge/WordPress-Plugin-21759B)
-![Version](https://img.shields.io/badge/Version-6.3.0-blue)
+![Version](https://img.shields.io/badge/Version-6.4.1-blue)
 ![License](https://img.shields.io/badge/License-Commercial-orange)
 ![Developer](https://img.shields.io/badge/Developer-EB%20Portfolyo-blue)
 
@@ -37,7 +37,7 @@ Yerel SEO çalışmalarınızı, hizmet bölgelerinizi, rakip işletmelerinizi v
 - Proje kayıtları ve HTML raporlama
 - Manuel sıralama ısı haritası ve rakip takibi
 
-## 📍 Pin Oluşturucu · v6.3.0
+## 📍 Pin Oluşturucu · v6.4.1
 
 1. **İşletme** — Projeyi müşteri grubuna ekleyin. İşletme bilgilerini ve sektörü girip anahtar kelime önerileri alın ve başlıklar oluşturun.
 2. **Konum ve dağılım** — Haritada bölgeyi seçin. Önizlemede merkez koordinatlarını, yarıçapı ve diğer projelerle olası çakışmaları kontrol edin.
@@ -45,11 +45,25 @@ Yerel SEO çalışmalarınızı, hizmet bölgelerinizi, rakip işletmelerinizi v
 
 Aynı işletme için başka bir bölge planlarken **Yeni katman için kopyala** seçeneğini kullanın. Müşteri grupları projeleri düzenler ve erişim yetkilerini değiştirmez.
 
+### Çok merkezli dağılım ve katman kontrolü
+
+- **Bölge seçimi** — İl veya ilçe arayın ya da 81 il listesinden hızlı seçim yapın. Merkezler yaklaşık olduğu için konumu haritada kontrol edin. Haritaya tıklayarak merkezi değiştirebilirsiniz.
+- **Nokta paylaşımı** — Ana merkez dahil en fazla 20 merkez seçebilirsiniz. Toplam nokta sayısı merkezler arasında eşit paylaştırılır. Örneğin 2.000 noktalı bir projede dört merkezin her birine 500 nokta düşer.
+- **Çakışma kontrolü** — Minimum mesafeyi ve kontrol edilecek katmanları seçin. Önizlemede çakışma görünürse **Çakışmaları gider** düğmesini kullanıp sonucu yeniden kontrol edin.
+- **Veri aktarımı** — Projenin JSON yedeğini alın. Eski CSV dosyalarını Google My Maps için WKT biçimine dönüştürebilir, dosyadaki başlık ve bilgileri koruyabilirsiniz.
+
 ## 🎬 Ürün Tanıtımı
 
 [GeoRank PRO — Resmî web sitesi ve ürün tanıtımı](https://www.ebportfolyo.com/)
 
 ## 📦 Sürüm Geçmişi / Changelog
+
+### v6.4.1 — Özellik özeti
+
+- İl ve ilçe araması, haritadan merkez seçimi ve çok merkezli nokta dağılımı.
+- Minimum mesafe ayarı, katmanlar arası çakışma kontrolü ve düzeltme aracı.
+- JSON yedekleme ve eski CSV dosyalarındaki koordinatları WKT’ye dönüştürme.
+- Ayarlar bölümünde tarayıcıya kaydedilen **Sıkı tablo düzeni** seçeneği.
 
 ### v6.3.0 — Pin Oluşturucu
 - Üç adımlı proje kurulumu ve yeni katman için proje kopyalama.
@@ -137,6 +151,10 @@ GeoRank PRO is a commercial WordPress plugin developed by EB Portfolyo for local
 - Three-step pin generator with keyword suggestions and title generation
 - Client grouping and project duplication for new layers
 - Distribution preview with overlap checks, total area, point and file counts
+- Province and district search, with up to 20 centers sharing the point total evenly
+- Minimum point spacing and cross-layer overlap correction
+- JSON project backups and CSV-to-WKT conversion for Google My Maps
+- Compact table layout saved in the browser
 - Project management
 - Client reporting
 - Domain-based licensing
