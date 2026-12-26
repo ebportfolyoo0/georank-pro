@@ -5,7 +5,7 @@
 ### Yerel SEO'da Yeni Bir Dönem!
 
 ![WordPress](https://img.shields.io/badge/WordPress-Plugin-21759B)
-![Version](https://img.shields.io/badge/Version-5.1.1-blue)
+![Version](https://img.shields.io/badge/Version-6.0.1-blue)
 ![License](https://img.shields.io/badge/License-Commercial-orange)
 ![Developer](https://img.shields.io/badge/Developer-EB%20Portfolyo-blue)
 
@@ -40,6 +40,34 @@ Yerel SEO çalışmalarınızı, hizmet bölgelerinizi, rakip işletmelerinizi v
 ## 🎬 Ürün Tanıtımı
 
 [GeoRank PRO — Resmî web sitesi ve ürün tanıtımı](https://www.ebportfolyo.com/)
+
+## 📦 Sürüm Geçmişi / Changelog
+
+### v6.0.1 — 26 Aralık 2026
+- WordPress güncelleme ekranına GeoRank PRO marka logosu eklendi.
+- Güncelleme bilgileri iyileştirildi.
+
+### v6.0.0
+- Birleşik yönetim merkezi.
+- 500 km yarıçap ve 20.000 pin kapasitesi.
+- Kare, üçgen ve yıldız dağılımları.
+- Özel alan çizimi ve güzergâh planlama.
+- Pin simgesi ve boyutu, toplu hariç tutma.
+- Logolu PDF raporları ve WhatsApp taslakları.
+- Güncelleme düğmesi.
+
+### v5.4.0
+- Yeni yönetim paneli ve işletme yönetimi.
+- Otomatik güncelleme ve lisans doğrulama.
+- GeoGrid, rakip ve anahtar kelime takibi.
+- Mobil iyileştirmeler ve ZIP bütünlük kontrolü.
+
+### v5.2.0 — Advanced Mapping
+- Dairesel grid, katmanlı yarıçap ve önizleme.
+- KML/CSV dışa aktarma, proje kayıtları ve HTML raporları.
+
+### v5.1.1
+- Önceki yayımlanan sürüm; ayrıntılı değişiklik notları mevcut değil.
 
 ## 👥 Kimler Kullanabilir?
 
