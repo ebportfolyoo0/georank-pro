@@ -5,7 +5,7 @@
 ### Yerel SEO'da Yeni Bir Dönem!
 
 ![WordPress](https://img.shields.io/badge/WordPress-Plugin-21759B)
-![Version](https://img.shields.io/badge/Version-6.4.1-blue)
+![Version](https://img.shields.io/badge/Version-6.5.1-blue)
 ![License](https://img.shields.io/badge/License-Commercial-orange)
 ![Developer](https://img.shields.io/badge/Developer-EB%20Portfolyo-blue)
 
@@ -37,7 +37,24 @@ Yerel SEO çalışmalarınızı, hizmet bölgelerinizi, rakip işletmelerinizi v
 - Proje kayıtları ve HTML raporlama
 - Manuel sıralama ısı haritası ve rakip takibi
 
-## 📍 Pin Oluşturucu · v6.4.1
+## 🗺️ Çoklu Bölge ve Harita Yöneticisi · v6.5.1
+
+**Çoklu Bölge** ile aynı projede 100’e kadar bölge için toplam 10.000 analiz noktası oluşturabilirsiniz. Her il veya ilçe için pin sayısını, yarıçapı (0,1–250 km), rengi, şekli ve boyutu ayrı seçebilirsiniz. Başlık, açıklama ve anahtar kelimeler de bölgeye göre değişebilir.
+
+Örneğin Çay için 2.000, Bolvadin için 3.000 ve Sultandağı için 1.000 nokta girin. **Tümünü oluştur** düğmesiyle 6.000 noktayı hazırlayın. **Tek KML indir** ile üç bölgeyi birlikte alın veya her satırdaki KML düğmesiyle ayrı dosyalar indirin.
+
+> İl ve ilçe merkezleri yaklaşık konumlardır. Dairesel dağılım idari sınırlarda kesilmez. Bölge ayarları sayfaya özeldir. Noktaları saklamak için **Harita Yöneticisi’ne aktar** seçeneğini kullanıp projeyi kaydedin.
+
+### Harita Yöneticisi
+
+- KML, KMZ veya CSV dosyalarından noktaları içe aktarın. Bir projede en fazla 100 katman ve toplam 10.000 nokta yönetebilirsiniz.
+- Leaflet ve OpenStreetMap üzerinde noktaları arayın, düzenleyin veya silin. Katmandaki başlıkları topluca numaralandırın ve açıklamaları güncelleyin.
+- Katmanları gösterip gizleyin ve yalnızca görünür katmanları KML olarak indirin.
+- Projeyi WordPress’te kaydedin. Haritayı bir sayfada göstermek için panelin verdiği kısa kodu kullanın. Örneğin proje kimliği 123 ise `[ebgr_map id="123"]` yazın.
+
+**Yayımlamadan önce** görünür katmanların açıklamalarını ve iletişim bilgilerini kontrol edin. Ziyaretçiler bu bilgileri de görebilir.
+
+## 📍 Pin Oluşturucu · v6.5.1
 
 1. **İşletme** — Projeyi müşteri grubuna ekleyin. İşletme bilgilerini ve sektörü girip anahtar kelime önerileri alın ve başlıklar oluşturun.
 2. **Konum ve dağılım** — Haritada bölgeyi seçin. Önizlemede merkez koordinatlarını, yarıçapı ve diğer projelerle olası çakışmaları kontrol edin.
@@ -57,6 +74,13 @@ Aynı işletme için başka bir bölge planlarken **Yeni katman için kopyala** 
 [GeoRank PRO — Resmî web sitesi ve ürün tanıtımı](https://www.ebportfolyo.com/)
 
 ## 📦 Sürüm Geçmişi / Changelog
+
+### v6.5.1 — Çoklu Bölge ve Harita Yöneticisi
+
+- İl ve ilçe bazında bağımsız pin ayarları ve hazır Afyon–Konya örneği.
+- Bölge başına ayrı KML veya tüm bölgeler için tek KML indirme.
+- KML, KMZ ve CSV içe aktarma, katman yönetimi ve nokta düzenleme.
+- Harita projelerini WordPress’te kaydetme ve kısa kodla yayımlama.
 
 ### v6.4.1 — Özellik özeti
 
@@ -143,6 +167,10 @@ GeoRank PRO is a commercial WordPress plugin developed by EB Portfolyo for local
 
 ### Key Features
 
+- Multi-region planning for up to 100 regions and 10,000 points in total, with separate radius, point count and marker settings per region
+- Separate or combined KML exports
+- Map Manager with KML, KMZ and CSV import, point editing and visible-layer export
+- Saved WordPress maps with shortcode publishing (visible layers include descriptions and contact details)
 - Service area mapping
 - Google My Maps export
 - Manual local ranking records
