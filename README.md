@@ -5,7 +5,7 @@
 ### Yerel SEO'da Yeni Bir Dönem!
 
 ![WordPress](https://img.shields.io/badge/WordPress-Plugin-21759B)
-![Version](https://img.shields.io/badge/Version-6.0.1-blue)
+![Version](https://img.shields.io/badge/Version-6.3.0-blue)
 ![License](https://img.shields.io/badge/License-Commercial-orange)
 ![Developer](https://img.shields.io/badge/Developer-EB%20Portfolyo-blue)
 
@@ -37,11 +37,24 @@ Yerel SEO çalışmalarınızı, hizmet bölgelerinizi, rakip işletmelerinizi v
 - Proje kayıtları ve HTML raporlama
 - Manuel sıralama ısı haritası ve rakip takibi
 
+## 📍 Pin Oluşturucu · v6.3.0
+
+1. **İşletme** — Projeyi müşteri grubuna ekleyin. İşletme bilgilerini ve sektörü girip anahtar kelime önerileri alın ve başlıklar oluşturun.
+2. **Konum ve dağılım** — Haritada bölgeyi seçin. Önizlemede merkez koordinatlarını, yarıçapı ve diğer projelerle olası çakışmaları kontrol edin.
+3. **Pin ve görünüm** — Pin görünümünü ayarlayın. Dışa aktarmadan önce toplam alanı (km²), analiz noktası sayısını ve kaç dosya oluşacağını kontrol edin.
+
+Aynı işletme için başka bir bölge planlarken **Yeni katman için kopyala** seçeneğini kullanın. Müşteri grupları projeleri düzenler ve erişim yetkilerini değiştirmez.
+
 ## 🎬 Ürün Tanıtımı
 
 [GeoRank PRO — Resmî web sitesi ve ürün tanıtımı](https://www.ebportfolyo.com/)
 
 ## 📦 Sürüm Geçmişi / Changelog
+
+### v6.3.0 — Pin Oluşturucu
+- Üç adımlı proje kurulumu ve yeni katman için proje kopyalama.
+- Müşteriye göre gruplama, anahtar kelime önerileri ve başlık oluşturma.
+- Dağılım önizlemesinde merkez, kontrol edilen proje ve çakışma sayıları.
 
 ### v6.0.1 — 26 Aralık 2026
 - WordPress güncelleme ekranına GeoRank PRO marka logosu eklendi.
@@ -121,6 +134,9 @@ GeoRank PRO is a commercial WordPress plugin developed by EB Portfolyo for local
 - Manual local ranking records
 - Competitor and keyword tracking
 - Performance comparison
+- Three-step pin generator with keyword suggestions and title generation
+- Client grouping and project duplication for new layers
+- Distribution preview with overlap checks, total area, point and file counts
 - Project management
 - Client reporting
 - Domain-based licensing
