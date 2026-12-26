@@ -29,6 +29,18 @@ Yerel SEO çalışmalarınızı, hizmet bölgelerinizi, rakip işletmelerinizi v
 - 🔐 Alan adına özel lisans sistemi
 - ⚡ Ücretli API zorunluluğu olmadan kullanım
 
+## 🆕 Gelişmiş Haritalandırma ve Analiz
+
+- Dairesel ve grid dağılımı
+- Katmanlı yarıçap ve dağılım önizlemesi
+- KML ve CSV dışa aktarma
+- Proje kayıtları ve HTML raporlama
+- Manuel sıralama ısı haritası ve rakip takibi
+
+## 🎬 Ürün Tanıtımı
+
+[GeoRank PRO — Resmî web sitesi ve ürün tanıtımı](https://www.ebportfolyo.com/)
+
 ## 👥 Kimler Kullanabilir?
 
 - SEO uzmanları
