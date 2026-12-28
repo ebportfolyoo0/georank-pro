@@ -11,7 +11,7 @@
 
 **EBGeoRank PRO**, EB Portfolyo’nun WordPress için geliştirdiği yerel SEO eklentisidir. Aynı işletme kaydıyla hizmet bölgenizi haritalayın, fotoğraflarınızı hazırlayın ve farklı konumlarda ölçtüğünüz sıralamaları karşılaştırın.
 
-[İndirme merkezi](https://www.ebportfolyo.com/georank-indir/) · [SEO araçları](#seo-araclari) · [Geotag Studio](#geotag-studio) · [Sürümler](#surumler) · [English](#english)
+[İndirme merkezi](https://www.ebportfolyo.com/georank-indir/) · [Lisans paketleri](#lisans-paketleri) · [SEO araçları](#seo-araclari) · [Geotag Studio](#geotag-studio) · [Sürümler](#surumler) · [English](#english)
 
 > **GeoRank PRO artık EBGeoRank PRO.** Güncelleme uyumluluğu için WordPress eklenti klasörü `eb-georank-pro` olarak kaldı. Bu depodaki GitHub ZIP’i tanıtım dosyalarını içerir. Kurulum için resmî indirme merkezindeki lisanslı paketi kullanın.
 
@@ -229,17 +229,24 @@ EBGeoRank PRO'yu satın almadan önce kendi WordPress sitenizde deneyimlemek iç
 - Alan adına özel deneme lisansı.
 - Otomatik ücretlendirme yoktur.
 
+<a id="lisans-paketleri"></a>
 ## 💳 Lisans Paketleri
 
-| Kullanım Süresi | Fiyat |
-| --- | --- |
-| 1 Ay | 1.500 TL |
-| 2 Ay | 2.750 TL |
-| 3 Ay | 3.750 TL |
-| 4 Ay | 4.750 TL |
-| 5 Ay | 5.500 TL |
+> **En düşük aylık maliyet · 5 ay**
+>
+> Aylık **1.100 TL**’ye denk gelir. Beş kez tek aylık lisans almaya göre toplam **2.000 TL** tasarruf edersiniz.
 
-Güncel fiyatlar ve lisans seçenekleri için resmî web sitemizi ziyaret edebilirsiniz.
+| Lisans süresi | Paket fiyatı | Aylık ortalama | Toplam tasarruf |
+| :--- | ---: | ---: | ---: |
+| 1 ay | 1.500 TL | 1.500 TL | — |
+| 2 ay | 2.750 TL | 1.375 TL | 250 TL |
+| 3 ay | 3.750 TL | 1.250 TL | 750 TL |
+| 4 ay | 4.750 TL | 1.187,50 TL | 1.250 TL |
+| **5 ay** | **5.500 TL** | **1.100 TL** | **2.000 TL** |
+
+Aylık ortalama, paket fiyatının kullanım süresine bölünmesiyle hesaplanır. Tasarruf hesabında tek aylık lisansın **1.500 TL** olan fiyatı esas alınır.
+
+[**Güncel lisans seçeneklerini inceleyin →**](https://www.ebportfolyo.com/) · [İndirme merkezi](https://www.ebportfolyo.com/georank-indir/)
 
 ## ⚙️ Kurulum
 
