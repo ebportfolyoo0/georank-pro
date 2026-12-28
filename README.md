@@ -100,12 +100,28 @@
 
 ### Harita Yöneticisi
 
+**Afyonkarahisar’da 2.000 noktalı hizmet alanı örneği**
+
+![EB Portfolyo için Afyonkarahisar merkezinde tek katmana aktarılan 2.000 analiz noktası](./assets/ebgeorank/harita-yoneticisi.webp)
+
+EB Portfolyo projesinde 5 km yarıçaplı çalışma alanı için hazırlanan 2.000 noktanın tamamı tek katmanda görünüyor. Bu noktalar planlama amaçlıdır. Fiziksel şubeleri veya ölçülmüş Google sıralamalarını göstermez.
+
+- Her müşteri için ayrı proje kaydedin. İlçeleri farklı renklerde katmanlara ayırarak hizmet bölgelerini karşılaştırın.
 - KML, KMZ veya CSV dosyalarından noktaları içe aktarın. Bir projede en fazla 100 katman ve toplam 10.000 nokta yönetebilirsiniz.
 - Leaflet ve OpenStreetMap üzerinde noktaları arayın, düzenleyin veya silin. Katmandaki başlıkları topluca numaralandırın ve açıklamaları güncelleyin.
 - Katmanları gösterip gizleyin ve yalnızca görünür katmanları KML olarak indirin.
 - Projeyi WordPress’te kaydedin. Haritayı bir sayfada göstermek için panelin verdiği kısa kodu kullanın. Örneğin proje kimliği 123 ise `[ebgr_map id="123"]` yazın.
 
 **Yayımlamadan önce** görünür katmanların açıklamalarını ve iletişim bilgilerini kontrol edin. Ziyaretçiler bu bilgileri de görebilir.
+
+### Harita Yöneticisi için geliştirme önerileri
+
+Aşağıdaki özellikler 8.0.3 sürümünde yer almıyor. Yoğun haritaları daha okunaklı kılmak ve bölgesel karşılaştırmayı kolaylaştırmak için değerlendiriliyor.
+
+- Pin boyutu ve saydamlık ayarları
+- Yakınlaştırma düzeyine göre otomatik pin gruplandırma
+- Nokta yoğunluğu için ısı haritası ve tam ekran görünüm
+- Konuma göre gerçek sıralama verilerini otomatik alma ve mahalle bazında karşılaştırma
 
 ## 📍 Pin Oluşturucu
 
