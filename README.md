@@ -1,19 +1,72 @@
-# georank-pro
+<p align="center">
+  <img src="./assets/ebgeorank/logo.gif" width="460" alt="EBGeoRank PRO">
+</p>
 
-# 🌍 GeoRank PRO
+# EBGeoRank PRO
 
-### Yerel SEO'da Yeni Bir Dönem!
+![Sürüm](https://img.shields.io/badge/Sürüm-8.0.3-145BE8)
+![WordPress](https://img.shields.io/badge/WordPress-5.8%2B-21759B)
+![PHP](https://img.shields.io/badge/PHP-7.4%2B-55539A)
+![Lisans](https://img.shields.io/badge/Lisans-Ticari-EF7023)
 
-![WordPress](https://img.shields.io/badge/WordPress-Plugin-21759B)
-![Version](https://img.shields.io/badge/Version-6.5.1-blue)
-![License](https://img.shields.io/badge/License-Commercial-orange)
-![Developer](https://img.shields.io/badge/Developer-EB%20Portfolyo-blue)
+**EBGeoRank PRO**, EB Portfolyo’nun WordPress için geliştirdiği yerel SEO eklentisidir. Aynı işletme kaydıyla hizmet bölgenizi haritalayın, fotoğraflarınızı hazırlayın ve farklı konumlarda ölçtüğünüz sıralamaları karşılaştırın.
 
-## 🚀 GeoRank PRO Nedir?
+[İndirme merkezi](https://www.ebportfolyo.com/georank-indir/) · [SEO araçları](#seo-araclari) · [Geotag Studio](#geotag-studio) · [Sürümler](#surumler) · [English](#english)
 
-GeoRank PRO, EB Portfolyo tarafından geliştirilen profesyonel bir WordPress yerel SEO yönetim yazılımıdır.
+> **GeoRank PRO artık EBGeoRank PRO.** Güncelleme uyumluluğu için WordPress eklenti klasörü `eb-georank-pro` olarak kaldı. Bu depodaki GitHub ZIP’i tanıtım dosyalarını içerir. Kurulum için resmî indirme merkezindeki lisanslı paketi kullanın.
 
-Yerel SEO çalışmalarınızı, hizmet bölgelerinizi, rakip işletmelerinizi ve anahtar kelime kayıtlarınızı tek bir yönetim panelinden yönetmenizi sağlar.
+<a id="seo-araclari"></a>
+## SEO Araçları
+
+**15 araç ve 6 kısayol** aynı ekranda. WordPress panelinde **EBGeoRank PRO → SEO Araçları** yolunu izleyin. Kayıtlı işletmenizi seçin veya bilgileri elle girin. Araçları adlarıyla arayabilir ya da kategoriye göre filtreleyebilirsiniz. Bu ekranda yaptığınız geçici değişiklikler kayıtlı projeyi değiştirmez.
+
+| Araç | Nasıl kullanılır? |
+| --- | --- |
+| Google puan hesaplama | Mevcut puanı, yorum sayısını ve hedefi girin. Araç, tamamı beş yıldız olan yeni değerlendirmeler varsayımıyla tahmini sayıyı hesaplar. |
+| Yorum bildirme kontrolü | Kişisel bilgi, tehdit, reklam ve ilgisiz içerik için gözlemlerinizi işaretleyin. |
+| Sahte yorum kontrolü | Benzer metinleri, zamanlamayı ve hizmet uyuşmazlıklarını değerlendirin. Bulgular tek başına sahtecilik kanıtı oluşturmaz. |
+| Yorum cevap oluşturucu | Olumlu yorum, eleştiri veya öneri için kişiselleştirilebilir Türkçe yanıt hazırlayın. |
+| Yorum isteme mesajı | İşletme adı ve yorum bağlantısıyla WhatsApp veya SMS metni oluşturun. |
+| Askıya alma tanısı | İsim, adres, mükerrer kayıt ve doğrulama bildirimlerini bir kontrol listesiyle inceleyin. |
+| Sahte işletme bildirme | Şüpheli kayıtlar için doğrulanması gereken bilgileri belirleyin. |
+| Açıklama oluşturucu | İşletme adı, hizmetler ve bölgeden karakter sayısıyla birlikte bir tanıtım taslağı alın. |
+| NAP tutarlılık kontrolü | İki kaydın işletme adını, adresini ve telefonunu karşılaştırın. |
+| Görünürlük kontrolü | Ölçtüğünüz sıraları girin. İlk 3, 10 ve 20 içindeki oranları ve bulunamayan konumları görün. |
+| Yerel SEO denetimi | Yapıştırdığınız HTML’de başlık, açıklama, H1, kanonik adres, görsel alt niteliği, telefon ve JSON-LD öğelerini inceleyin. |
+| AI bot erişim kontrolü | Yapıştırdığınız robots.txt metnindeki bot kurallarını listeleyin. Canlı erişim ayrıca doğrulanmalıdır. |
+| Platform kontrolü | Google Maps, Instagram, Facebook, LinkedIn, Yandex Maps ve Apple Maps aramalarından doğruladığınız kayıtları işaretleyin. |
+| Yerel işletme Schema | İşletme bilgilerinden LocalBusiness JSON-LD kodu üretin. Koordinat eklemek isteğe bağlıdır. |
+| İşletme profili sözlüğü | NAP, GeoGrid, KML, EXIF ve diğer terimleri arayın. |
+
+**Kısayollar** profil sağlık testi, yorum bağlantısı ve QR kodu, rakip analizi, hizmet bölgesi planlama, harita pinleme ve Geotag Studio ekranlarını açar.
+
+Örneğin görünürlük kontrolüne `1, 7, 3, 0` girildiğinde dört konumdan ikisi ilk üçtedir (%50). Sıfır, işletmenin bulunamadığı konumu belirtir. Sıralamaları kullanıcı girer. Kontrol listeleri otomatik bildirim göndermez.
+
+<a id="geotag-studio"></a>
+## Geotag Studio
+
+1. **Fotoğrafları seçin.** Bilgisayardan sürükleyip bırakın veya aynı alan adındaki WordPress medya kütüphanesinden alın. JPG, PNG, WebP ve tarayıcının açabildiği HEIC dosyalarını kullanabilirsiniz.
+2. **İşletmeyi bulun.** Kayıtlı projeyi seçin, adres arayın veya haritadan bir nokta belirleyin. OpenStreetMap varsayılan seçenektir. İsteğe bağlı Google Maps araması için Maps JavaScript API ve Places API (New) etkin bir tarayıcı anahtarı gerekir. Sağlayıcı ücretleri uygulanabilir.
+3. **Konumları doğrulayın.** Mevcut GPS’i koruyun, işletme noktasını seçin veya her karta ayrı koordinat girin. Hizmet alanı dağıtımı geometrik noktalar önerir. Bunları gerçek çekim yerleriyle karşılaştırın ve gerekiyorsa kartlarda düzeltin.
+4. **Metinleri düzenleyin.** Sektör ve bölgeye dayalı önerilerden dosya adı, başlık, açıklama ve alt metin hazırlayın. Kartlarda dış mekân, iç mekân, ürün, hizmet, ekip, kapak ve logo türlerini seçebilirsiniz.
+5. **Tarihi kontrol edin.** Orijinal tarihi koruyabilir, çekimleri birer dakika arayla sıralayabilir, saati topluca kaydırabilir veya dosya tarihini kullanabilirsiniz. Tarihi bilinmeyen görselleri boş bırakabilirsiniz.
+6. **Çıktıyı seçin.** Orijinal JPEG, 5 MB sınırına yönelik işletme profili ayarı, 1600 piksel web ayarı veya özel boyut ve kalite seçeneklerini kullanın. Filigran ve elle seçilen alanlara mozaik ekleyebilirsiniz.
+
+| Çıktı | Kullanım |
+| --- | --- |
+| JPEG | GPS ve tarih için EXIF, açıklama ve hak bilgileri için EXIF, XMP ve IPTC |
+| WebP | Web için isteğe bağlı konumsuz kopya |
+| ZIP, CSV, KML | Toplu indirme, fotoğraf raporu ve Google My Maps aktarımı |
+| HTML ve XML | Alt metinli görsel etiketleri ve görsel site haritası |
+
+**EXIF görüntüle** sekmesinde indirdiğiniz JPG’yi açarak desteklenen alanları kontrol edin. **EXIF temizle** paylaşım için temiz bir kopya üretir. Fotoğraflar tarayıcıda işlenir. Arama metni ve harita istekleri seçilen harita sağlayıcısına gider. Özel adreslerin GPS, CSV ve KML çıktılarında yer almadığını paylaşmadan önce kontrol edin.
+
+### Marka dosyaları
+
+| Eklenti simgesi | Yönetim menüsü | Yatay logo |
+| :---: | :---: | :---: |
+| <img src="./assets/ebgeorank/icon.gif" width="72" alt="Kare EBGeoRank işareti"> | <img src="./assets/ebgeorank/menu.gif" width="20" alt="Menü simgesi"> | <img src="./assets/ebgeorank/logo.png" width="225" alt="EBGeoRank PRO sabit logo"> |
+| [256 × 256 GIF](assets/ebgeorank/icon.gif) | [20 × 20 GIF](assets/ebgeorank/menu.gif) | [Hareketli GIF](assets/ebgeorank/logo.gif) · [Sabit PNG](assets/ebgeorank/logo.png) |
 
 ## ✨ Öne Çıkan Özellikler
 
@@ -37,7 +90,7 @@ Yerel SEO çalışmalarınızı, hizmet bölgelerinizi, rakip işletmelerinizi v
 - Proje kayıtları ve HTML raporlama
 - Manuel sıralama ısı haritası ve rakip takibi
 
-## 🗺️ Çoklu Bölge ve Harita Yöneticisi · v6.5.1
+## 🗺️ Çoklu Bölge ve Harita Yöneticisi
 
 **Çoklu Bölge** ile aynı projede 100’e kadar bölge için toplam 10.000 analiz noktası oluşturabilirsiniz. Her il veya ilçe için pin sayısını, yarıçapı (0,1–250 km), rengi, şekli ve boyutu ayrı seçebilirsiniz. Başlık, açıklama ve anahtar kelimeler de bölgeye göre değişebilir.
 
@@ -54,7 +107,7 @@ Yerel SEO çalışmalarınızı, hizmet bölgelerinizi, rakip işletmelerinizi v
 
 **Yayımlamadan önce** görünür katmanların açıklamalarını ve iletişim bilgilerini kontrol edin. Ziyaretçiler bu bilgileri de görebilir.
 
-## 📍 Pin Oluşturucu · v6.5.1
+## 📍 Pin Oluşturucu
 
 1. **İşletme** — Projeyi müşteri grubuna ekleyin. İşletme bilgilerini ve sektörü girip anahtar kelime önerileri alın ve başlıklar oluşturun.
 2. **Konum ve dağılım** — Haritada bölgeyi seçin. Önizlemede merkez koordinatlarını, yarıçapı ve diğer projelerle olası çakışmaları kontrol edin.
@@ -71,9 +124,45 @@ Aynı işletme için başka bir bölge planlarken **Yeni katman için kopyala** 
 
 ## 🎬 Ürün Tanıtımı
 
-[GeoRank PRO — Resmî web sitesi ve ürün tanıtımı](https://www.ebportfolyo.com/)
+[EBGeoRank PRO — Resmî web sitesi ve ürün tanıtımı](https://www.ebportfolyo.com/)
 
+<a id="surumler"></a>
 ## 📦 Sürüm Geçmişi / Changelog
+
+### v8.0.3 — WordPress yönetim menüsü
+
+- Sol menü için 20 × 20 piksel hareketli simge eklendi. Boyut kuralı tüm yönetim ekranlarında uygulanarak menü taşması giderildi.
+
+### v8.0.2 — Eklenti ve güncelleme ekranları
+
+- Kare GIF, eklenti listesi ve güncelleme satırına eklendi. Görsel adresleri sürüm numarasıyla yenilendi.
+
+### v8.0.1 — EBGeoRank PRO
+
+- GeoRank PRO adı EBGeoRank PRO olarak güncellendi. Yatay hareketli logo, kare simge ve sabit logo eklendi.
+
+### v8.0.0 — SEO Araçları
+
+- Kayıtlı işletme seçimi, kategori filtreleri, arama, 15 yeni araç ve 6 kısayol eklendi.
+- ZIP içindeki dosyaların tarihi dışa aktarma zamanını gösterecek şekilde düzeltildi.
+
+### v7.1.1 — İşletme araması ve fotoğraf türleri
+
+- İşletme adı aramasında kayıtlı eşleşmelere öncelik verildi. Fotoğraf türü listesi ve seçim düğmeleri düzeltildi.
+
+### v7.1.0 — Hizmet alanı ve fotoğraf verileri
+
+- Yarıçapa göre konum önerileri, nokta önizlemesi, sektör önerileri ve isteğe bağlı Google Maps araması eklendi.
+- XMP ve IPTC yazımı, saat dilimi, GPS zamanı, özel sıkıştırma, karanlık ve netlik uyarıları eklendi.
+
+### v7.0.1 — Fotoğraf iş akışı
+
+- Altı adımlı ekran, fotoğraf kartları, kategori sayaçları ve indirme özeti düzenlendi.
+
+### v7.0.0 — Geotag Studio
+
+- Toplu fotoğraf hazırlama, EXIF görüntüleme ve temizleme, QR kodu ve profil öz değerlendirmesi eklendi.
+- JPEG, WebP, ZIP, CSV, KML, HTML ve XML çıktıları kullanıma sunuldu.
 
 ### v6.5.1 — Çoklu Bölge ve Harita Yöneticisi
 
@@ -95,7 +184,7 @@ Aynı işletme için başka bir bölge planlarken **Yeni katman için kopyala** 
 - Dağılım önizlemesinde merkez, kontrol edilen proje ve çakışma sayıları.
 
 ### v6.0.1 — 26 Aralık 2026
-- WordPress güncelleme ekranına GeoRank PRO marka logosu eklendi.
+- WordPress güncelleme ekranına EBGeoRank PRO marka logosu eklendi.
 - Güncelleme bilgileri iyileştirildi.
 
 ### v6.0.0
@@ -133,7 +222,7 @@ Aynı işletme için başka bir bölge planlarken **Yeni katman için kopyala** 
 
 ## 🎁 7 Gün Ücretsiz Deneyin
 
-GeoRank PRO'yu satın almadan önce kendi WordPress sitenizde deneyimlemek için ücretsiz deneme lisansı talep edebilirsiniz.
+EBGeoRank PRO'yu satın almadan önce kendi WordPress sitenizde deneyimlemek için ücretsiz deneme lisansı talep edebilirsiniz.
 
 - Kredi kartı gerekmez.
 - Satın alma zorunluluğu yoktur.
@@ -159,13 +248,18 @@ Güncel fiyatlar ve lisans seçenekleri için resmî web sitemizi ziyaret edebil
 3. WordPress yönetim panelinden eklentiyi yükleyin.
 4. Eklentiyi etkinleştirin.
 5. Alan adınıza özel lisans anahtarınızı girin.
-6. GeoRank PRO ile çalışmalarınıza başlayın.
+6. EBGeoRank PRO → İşletmelerim bölümünden bir proje seçin veya yeni bir işletme oluşturun.
 
+<a id="english"></a>
 ## 🌐 English Overview
 
-GeoRank PRO is a commercial WordPress plugin developed by EB Portfolyo for local SEO management, service area planning, manual ranking records, competitor tracking and client reporting.
+EBGeoRank PRO is a commercial WordPress plugin developed by EB Portfolyo for local SEO management, service area planning, manual ranking records, competitor tracking and client reporting.
 
 ### Key Features
+
+- Version 8.0.3 includes the EBGeoRank PRO branding and a dedicated animated WordPress menu icon.
+- The SEO hub includes 15 tools and 6 shortcuts for reviews, listing checks, manual visibility metrics, HTML and robots.txt analysis, and LocalBusiness JSON-LD.
+- Geotag Studio prepares JPEG metadata, optional WebP copies, map exports and image sitemaps in the browser. Confirm suggested locations before export.
 
 - Multi-region planning for up to 100 regions and 10,000 points in total, with separate radius, point count and marker settings per region
 - Separate or combined KML exports
@@ -196,7 +290,7 @@ Haritalandırma noktaları şematik analiz noktalarıdır. Gerçek işletme adre
 ## 🔗 Resmî Bağlantılar
 
 - [EB Portfolyo Web Sitesi](https://www.ebportfolyo.com/)
-- [GeoRank PRO İndirme Merkezi](https://www.ebportfolyo.com/georank-indir/)
+- [EBGeoRank PRO İndirme Merkezi](https://www.ebportfolyo.com/georank-indir/)
 - [WhatsApp İletişim](https://wa.me/905432525677)
 
 ## 👨‍💻 Geliştirici
@@ -219,4 +313,4 @@ Bu GitHub deposu ürün tanıtımı ve dokümantasyon amacıyla oluşturulmuştu
 
 © 2026 EB Portfolyo.
 
-**GeoRank PRO — Local SEO Intelligence**
+**EBGeoRank PRO — Local SEO Intelligence**
