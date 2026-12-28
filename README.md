@@ -4,21 +4,118 @@
 
 # EBGeoRank PRO
 
-![Sürüm](https://img.shields.io/badge/Sürüm-8.0.3-145BE8)
+![Sürüm](https://img.shields.io/badge/Sürüm-8.0.4-145BE8)
 ![WordPress](https://img.shields.io/badge/WordPress-5.8%2B-21759B)
 ![PHP](https://img.shields.io/badge/PHP-7.4%2B-55539A)
 ![Lisans](https://img.shields.io/badge/Lisans-Ticari-EF7023)
 
-**EBGeoRank PRO**, EB Portfolyo’nun WordPress için geliştirdiği yerel SEO eklentisidir. Aynı işletme kaydıyla hizmet bölgenizi haritalayın, fotoğraflarınızı hazırlayın ve farklı konumlarda ölçtüğünüz sıralamaları karşılaştırın.
+**WordPress’te hizmet alanınızı planlayın, fotoğraflarınızı hazırlayın ve yerel sıralamalarınızı karşılaştırın.**
 
-[İndirme merkezi](https://www.ebportfolyo.com/georank-indir/) · [Lisans paketleri](#lisans-paketleri) · [SEO araçları](#seo-araclari) · [Geotag Studio](#geotag-studio) · [Sürümler](#surumler) · [English](#english)
+[**7 gün ücretsiz dene →**](https://www.ebportfolyo.com/georank-indir/#georank-trial) · [Ürünü incele](https://www.ebportfolyo.com/?eb_sayfa=georank-pro) · [Lisans satın al](https://www.ebportfolyo.com/?eb_sayfa=georank-pro#gr-prices) · [English](#english)
 
-> **GeoRank PRO artık EBGeoRank PRO.** Güncelleme uyumluluğu için WordPress eklenti klasörü `eb-georank-pro` olarak kaldı. Bu depodaki GitHub ZIP’i tanıtım dosyalarını içerir. Kurulum için resmî indirme merkezindeki lisanslı paketi kullanın.
+[Harita Yöneticisi](#harita-yöneticisi) · [Geotag Studio](#geotag-studio) · [SEO araçları](#seo-araclari) · [Fiyatlar](#lisans-paketleri) · [Sürümler](#surumler) · [Yol haritası](#yol-haritasi)
+
+## Hangi iş için hangi araç?
+
+| İhtiyacınız | Kullanacağınız bölüm | Sonuç |
+| --- | --- | --- |
+| İlçelere göre hizmet alanı planlamak | Pin Oluşturucu ve Harita Yöneticisi | Renkli katmanlar, KML dosyası veya sitenize ekleyebileceğiniz harita |
+| Ürün fotoğraflarını yayına hazırlamak | Geotag Studio | Yazar, telif ve konum bilgilerini kontrol ettiğiniz JPEG kopyaları |
+| Farklı mahallelerdeki sonuçları karşılaştırmak | GeoGrid ve Sıralama Takibi | Elle girdiğiniz ölçümlerin renkli görünümü |
+| İşletme profilini değerlendirmek | SEO Araçları | Profil kontrolü, yorum QR kodu ve iyileştirme önerileri |
+
+> **İlk kez kullanıyorsanız** tek bir işletme ve küçük bir bölgeyle başlayın. Analiz noktaları fiziksel şubeleri göstermez. Google sıralamaları otomatik alınmaz.
+
+<a id="geotag-studio"></a>
+## Geotag Studio
+
+**8.0.4 ile gelen yenilikler**
+
+| İşlem | 8.0.3 | 8.0.4 |
+| --- | --- | --- |
+| Anahtar kelimeler | En fazla 6 | Görsel başına en fazla 30 |
+| Yazar ve telif | İşletme bilgilerinden oluşturulur | Elle girilebilir veya kaynaktan korunabilir |
+| Başlık ve açıklama | Fotoğraf bazında düzenleme | Toplu düzenleme ve fotoğraf bazında değişiklik |
+| JPEG metinleri | Çıktı için yeniden oluşturulur | Desteklenen kaynak metinlerini koruma seçeneği |
+
+![Geotag Studio ekranında fotoğraf seçimi ve işletme konumu](./assets/ebgeorank/geotag-studio.webp)
+
+*Fotoğraf seçimi ve konum ekranı v8.0.3’ten alınmıştır. Yeni metin ve telif ayarları 8.0.4 sürümünün 4. ve 6. adımlarındadır.*
+
+**Örnek kullanım** — Bir ürün çekiminde tüm fotoğraflara aynı telif bilgisini girin. Bir kareye özel başlık yazarsanız o karede karttaki başlık kullanılır. Her fotoğrafın kendi yazarını korumak için **Kaynak EXIF metinlerini koru** seçeneğini açın, yazar ve telif seçimini açık tutup ortak alanları boş bırakın.
+
+<details>
+<summary>Fotoğraf hazırlamanın 6 adımı, dosya biçimleri ve gizlilik</summary>
+
+1. **Fotoğrafları seçin.** Bilgisayardan sürükleyip bırakın veya aynı alan adındaki WordPress medya kütüphanesinden alın. JPG, PNG, WebP ve tarayıcının açabildiği HEIC dosyalarını kullanabilirsiniz.
+2. **İşletmeyi bulun.** Kayıtlı projeyi seçin, adres arayın veya haritadan bir nokta belirleyin. OpenStreetMap varsayılan seçenektir. İsteğe bağlı Google Maps araması için Maps JavaScript API ve Places API (New) etkin bir tarayıcı anahtarı gerekir. Sağlayıcı ücretleri uygulanabilir.
+3. **Konumları doğrulayın.** Mevcut GPS’i koruyun, işletme noktasını seçin veya her karta ayrı koordinat girin. Hizmet alanı dağıtımı geometrik noktalar önerir. Bunları gerçek çekim yerleriyle karşılaştırın ve gerekiyorsa kartlarda düzeltin.
+4. **Metinleri düzenleyin.** Sektör ve bölgeye dayalı önerilerden dosya adı, başlık, açıklama ve alt metin hazırlayın. Kartlarda dış mekân, iç mekân, ürün, hizmet, ekip, kapak ve logo türlerini seçebilirsiniz.
+5. **Tarihi kontrol edin.** Orijinal tarihi koruyabilir, çekimleri birer dakika arayla sıralayabilir, saati topluca kaydırabilir veya dosya tarihini kullanabilirsiniz. Tarihi bilinmeyen görselleri boş bırakabilirsiniz.
+6. **Çıktıyı seçin.** Orijinal JPEG, 5 MB sınırına yönelik işletme profili ayarı, 1600 piksel web ayarı veya özel boyut ve kalite seçeneklerini kullanın. Filigran ve elle seçilen alanlara mozaik ekleyebilirsiniz.
+
+| Çıktı | Kullanım |
+| --- | --- |
+| JPEG | GPS ve tarih için EXIF, açıklama ve hak bilgileri için EXIF, XMP ve IPTC |
+| WebP | Web için isteğe bağlı konumsuz kopya |
+| ZIP, CSV, KML | Toplu indirme, fotoğraf raporu ve Google My Maps aktarımı |
+| HTML ve XML | Alt metinli görsel etiketleri ve görsel site haritası |
+
+**EXIF görüntüle** sekmesinde indirdiğiniz JPG’yi açarak desteklenen alanları kontrol edin. **EXIF temizle** paylaşım için temiz bir kopya üretir. Fotoğraflar tarayıcıda işlenir. Arama metni ve harita istekleri seçilen harita sağlayıcısına gider. Özel adreslerin GPS, CSV ve KML çıktılarında yer almadığını paylaşmadan önce kontrol edin.
+
+</details>
+
+## Harita Yöneticisi
+
+**Afyonkarahisar’da 2.000 noktalı hizmet alanı örneği**
+
+![EB Portfolyo için Afyonkarahisar merkezinde tek katmana aktarılan 2.000 analiz noktası](./assets/ebgeorank/harita-yoneticisi.webp)
+
+EB Portfolyo projesinde 5 km yarıçaplı çalışma alanı için hazırlanan 2.000 noktanın tamamı tek katmanda görünüyor. Bu noktalar planlama amaçlıdır. Fiziksel şubeleri veya ölçülmüş Google sıralamalarını göstermez.
+
+- Her müşteri için ayrı proje kaydedin. İlçeleri farklı renklerde katmanlara ayırarak hizmet bölgelerini karşılaştırın.
+- KML, KMZ veya CSV dosyalarından noktaları içe aktarın. Bir projede en fazla 100 katman ve toplam 10.000 nokta yönetebilirsiniz.
+- Leaflet ve OpenStreetMap üzerinde noktaları arayın, düzenleyin veya silin. Katmandaki başlıkları topluca numaralandırın ve açıklamaları güncelleyin.
+- Katmanları gösterip gizleyin ve yalnızca görünür katmanları KML olarak indirin.
+- Projeyi WordPress’te kaydedin. Haritayı bir sayfada göstermek için panelin verdiği kısa kodu kullanın. Örneğin proje kimliği 123 ise `[ebgr_map id="123"]` yazın.
+
+**Yayımlamadan önce** görünür katmanların açıklamalarını ve iletişim bilgilerini kontrol edin. Ziyaretçiler bu bilgileri de görebilir.
+
+<details>
+<summary>Pin oluşturma, çoklu bölge ve katman seçenekleri</summary>
+
+## 🗺️ Çoklu Bölge ve Harita Yöneticisi
+
+**Çoklu Bölge** ile aynı projede 100’e kadar bölge için toplam 10.000 analiz noktası oluşturabilirsiniz. Her il veya ilçe için pin sayısını, yarıçapı (0,1–250 km), rengi, şekli ve boyutu ayrı seçebilirsiniz. Başlık, açıklama ve anahtar kelimeler de bölgeye göre değişebilir.
+
+Örneğin Çay için 2.000, Bolvadin için 3.000 ve Sultandağı için 1.000 nokta girin. **Tümünü oluştur** düğmesiyle 6.000 noktayı hazırlayın. **Tek KML indir** ile üç bölgeyi birlikte alın veya her satırdaki KML düğmesiyle ayrı dosyalar indirin.
+
+> İl ve ilçe merkezleri yaklaşık konumlardır. Dairesel dağılım idari sınırlarda kesilmez. Bölge ayarları sayfaya özeldir. Noktaları saklamak için **Harita Yöneticisi’ne aktar** seçeneğini kullanıp projeyi kaydedin.
+
+## 📍 Pin Oluşturucu
+
+1. **İşletme** — Projeyi müşteri grubuna ekleyin. İşletme bilgilerini ve sektörü girip anahtar kelime önerileri alın ve başlıklar oluşturun.
+2. **Konum ve dağılım** — Haritada bölgeyi seçin. Önizlemede merkez koordinatlarını, yarıçapı ve diğer projelerle olası çakışmaları kontrol edin.
+3. **Pin ve görünüm** — Pin görünümünü ayarlayın. Dışa aktarmadan önce toplam alanı (km²), analiz noktası sayısını ve kaç dosya oluşacağını kontrol edin.
+
+Aynı işletme için başka bir bölge planlarken **Yeni katman için kopyala** seçeneğini kullanın. Müşteri grupları projeleri düzenler ve erişim yetkilerini değiştirmez.
+
+### Çok merkezli dağılım ve katman kontrolü
+
+- **Bölge seçimi** — İl veya ilçe arayın ya da 81 il listesinden hızlı seçim yapın. Merkezler yaklaşık olduğu için konumu haritada kontrol edin. Haritaya tıklayarak merkezi değiştirebilirsiniz.
+- **Nokta paylaşımı** — Ana merkez dahil en fazla 20 merkez seçebilirsiniz. Toplam nokta sayısı merkezler arasında eşit paylaştırılır. Örneğin 2.000 noktalı bir projede dört merkezin her birine 500 nokta düşer.
+- **Çakışma kontrolü** — Minimum mesafeyi ve kontrol edilecek katmanları seçin. Önizlemede çakışma görünürse **Çakışmaları gider** düğmesini kullanıp sonucu yeniden kontrol edin.
+- **Veri aktarımı** — Projenin JSON yedeğini alın. Eski CSV dosyalarını Google My Maps için WKT biçimine dönüştürebilir, dosyadaki başlık ve bilgileri koruyabilirsiniz.
+
+</details>
 
 <a id="seo-araclari"></a>
 ## SEO Araçları
 
 **15 araç ve 6 kısayol** aynı ekranda. WordPress panelinde **EBGeoRank PRO → SEO Araçları** yolunu izleyin. Kayıtlı işletmenizi seçin veya bilgileri elle girin. Araçları adlarıyla arayabilir ya da kategoriye göre filtreleyebilirsiniz. Bu ekranda yaptığınız geçici değişiklikler kayıtlı projeyi değiştirmez.
+
+<details>
+<summary>15 aracın kullanım örneklerini ve 6 kısayolu göster</summary>
 
 | Araç | Nasıl kullanılır? |
 | --- | --- |
@@ -42,108 +139,58 @@
 
 Örneğin görünürlük kontrolüne `1, 7, 3, 0` girildiğinde dört konumdan ikisi ilk üçtedir (%50). Sıfır, işletmenin bulunamadığı konumu belirtir. Sıralamaları kullanıcı girer. Kontrol listeleri otomatik bildirim göndermez.
 
-<a id="geotag-studio"></a>
-## Geotag Studio
+</details>
 
-1. **Fotoğrafları seçin.** Bilgisayardan sürükleyip bırakın veya aynı alan adındaki WordPress medya kütüphanesinden alın. JPG, PNG, WebP ve tarayıcının açabildiği HEIC dosyalarını kullanabilirsiniz.
-2. **İşletmeyi bulun.** Kayıtlı projeyi seçin, adres arayın veya haritadan bir nokta belirleyin. OpenStreetMap varsayılan seçenektir. İsteğe bağlı Google Maps araması için Maps JavaScript API ve Places API (New) etkin bir tarayıcı anahtarı gerekir. Sağlayıcı ücretleri uygulanabilir.
-3. **Konumları doğrulayın.** Mevcut GPS’i koruyun, işletme noktasını seçin veya her karta ayrı koordinat girin. Hizmet alanı dağıtımı geometrik noktalar önerir. Bunları gerçek çekim yerleriyle karşılaştırın ve gerekiyorsa kartlarda düzeltin.
-4. **Metinleri düzenleyin.** Sektör ve bölgeye dayalı önerilerden dosya adı, başlık, açıklama ve alt metin hazırlayın. Kartlarda dış mekân, iç mekân, ürün, hizmet, ekip, kapak ve logo türlerini seçebilirsiniz.
-5. **Tarihi kontrol edin.** Orijinal tarihi koruyabilir, çekimleri birer dakika arayla sıralayabilir, saati topluca kaydırabilir veya dosya tarihini kullanabilirsiniz. Tarihi bilinmeyen görselleri boş bırakabilirsiniz.
-6. **Çıktıyı seçin.** Orijinal JPEG, 5 MB sınırına yönelik işletme profili ayarı, 1600 piksel web ayarı veya özel boyut ve kalite seçeneklerini kullanın. Filigran ve elle seçilen alanlara mozaik ekleyebilirsiniz.
+## 🎁 7 Gün Ücretsiz Deneyin
 
-| Çıktı | Kullanım |
-| --- | --- |
-| JPEG | GPS ve tarih için EXIF, açıklama ve hak bilgileri için EXIF, XMP ve IPTC |
-| WebP | Web için isteğe bağlı konumsuz kopya |
-| ZIP, CSV, KML | Toplu indirme, fotoğraf raporu ve Google My Maps aktarımı |
-| HTML ve XML | Alt metinli görsel etiketleri ve görsel site haritası |
+EBGeoRank PRO'yu satın almadan önce kendi WordPress sitenizde deneyimlemek için ücretsiz deneme lisansı talep edebilirsiniz.
 
-**EXIF görüntüle** sekmesinde indirdiğiniz JPG’yi açarak desteklenen alanları kontrol edin. **EXIF temizle** paylaşım için temiz bir kopya üretir. Fotoğraflar tarayıcıda işlenir. Arama metni ve harita istekleri seçilen harita sağlayıcısına gider. Özel adreslerin GPS, CSV ve KML çıktılarında yer almadığını paylaşmadan önce kontrol edin.
+- Kredi kartı gerekmez.
+- Satın alma zorunluluğu yoktur.
+- Alan adına özel deneme lisansı.
+- Otomatik ücretlendirme yoktur.
 
-### Marka dosyaları
+[Ücretsiz deneme talep et](https://www.ebportfolyo.com/georank-indir/#georank-trial)
 
-| Eklenti simgesi | Yönetim menüsü | Yatay logo |
-| :---: | :---: | :---: |
-| <img src="./assets/ebgeorank/icon.gif" width="72" alt="Kare EBGeoRank işareti"> | <img src="./assets/ebgeorank/menu.gif" width="20" alt="Menü simgesi"> | <img src="./assets/ebgeorank/logo.png" width="225" alt="EBGeoRank PRO sabit logo"> |
-| [256 × 256 GIF](assets/ebgeorank/icon.gif) | [20 × 20 GIF](assets/ebgeorank/menu.gif) | [Hareketli GIF](assets/ebgeorank/logo.gif) · [Sabit PNG](assets/ebgeorank/logo.png) |
+<a id="lisans-paketleri"></a>
+## 💳 Lisans Paketleri
 
-## ✨ Öne Çıkan Özellikler
+> **En düşük aylık maliyet · 5 ay**
+>
+> Aylık **1.100 TL**’ye denk gelir. Beş kez tek aylık lisans almaya göre toplam **2.000 TL** tasarruf edersiniz.
 
-- 📍 Hizmet bölgesi haritalandırma
-- 🗺️ Google My Maps veri aktarımı
-- 📊 Manuel bölgesel sıralama kayıtları
-- 🔍 Rakip işletme takibi
-- 🎯 Anahtar kelime takibi
-- 📈 Performans karşılaştırması
-- 📋 SEO profil kontrolü
-- 📁 Proje yönetimi
-- 📑 Müşteri raporları
-- 🔐 Alan adına özel lisans sistemi
-- ⚡ Ücretli API zorunluluğu olmadan kullanım
+| Lisans süresi | Paket fiyatı | Aylık ortalama | Toplam tasarruf |
+| :--- | ---: | ---: | ---: |
+| 1 ay | 1.500 TL | 1.500 TL | — |
+| 2 ay | 2.750 TL | 1.375 TL | 250 TL |
+| 3 ay | 3.750 TL | 1.250 TL | 750 TL |
+| 4 ay | 4.750 TL | 1.187,50 TL | 1.250 TL |
+| **5 ay** | **5.500 TL** | **1.100 TL** | **2.000 TL** |
 
-## 🆕 Gelişmiş Haritalandırma ve Analiz
+Aylık ortalama, paket fiyatının kullanım süresine bölünmesiyle hesaplanır. Tasarruf hesabında tek aylık lisansın **1.500 TL** olan fiyatı esas alınır.
 
-- Dairesel ve grid dağılımı
-- Katmanlı yarıçap ve dağılım önizlemesi
-- KML ve CSV dışa aktarma
-- Proje kayıtları ve HTML raporlama
-- Manuel sıralama ısı haritası ve rakip takibi
+[**Süre seç ve satın al →**](https://www.ebportfolyo.com/?eb_sayfa=georank-pro#gr-prices) · [Lisanslı ürünü indir](https://www.ebportfolyo.com/georank-indir/)
 
-## 🗺️ Çoklu Bölge ve Harita Yöneticisi
+## ⚙️ Kurulum
 
-**Çoklu Bölge** ile aynı projede 100’e kadar bölge için toplam 10.000 analiz noktası oluşturabilirsiniz. Her il veya ilçe için pin sayısını, yarıçapı (0,1–250 km), rengi, şekli ve boyutu ayrı seçebilirsiniz. Başlık, açıklama ve anahtar kelimeler de bölgeye göre değişebilir.
-
-Örneğin Çay için 2.000, Bolvadin için 3.000 ve Sultandağı için 1.000 nokta girin. **Tümünü oluştur** düğmesiyle 6.000 noktayı hazırlayın. **Tek KML indir** ile üç bölgeyi birlikte alın veya her satırdaki KML düğmesiyle ayrı dosyalar indirin.
-
-> İl ve ilçe merkezleri yaklaşık konumlardır. Dairesel dağılım idari sınırlarda kesilmez. Bölge ayarları sayfaya özeldir. Noktaları saklamak için **Harita Yöneticisi’ne aktar** seçeneğini kullanıp projeyi kaydedin.
-
-### Harita Yöneticisi
-
-**Afyonkarahisar’da 2.000 noktalı hizmet alanı örneği**
-
-![EB Portfolyo için Afyonkarahisar merkezinde tek katmana aktarılan 2.000 analiz noktası](./assets/ebgeorank/harita-yoneticisi.webp)
-
-EB Portfolyo projesinde 5 km yarıçaplı çalışma alanı için hazırlanan 2.000 noktanın tamamı tek katmanda görünüyor. Bu noktalar planlama amaçlıdır. Fiziksel şubeleri veya ölçülmüş Google sıralamalarını göstermez.
-
-- Her müşteri için ayrı proje kaydedin. İlçeleri farklı renklerde katmanlara ayırarak hizmet bölgelerini karşılaştırın.
-- KML, KMZ veya CSV dosyalarından noktaları içe aktarın. Bir projede en fazla 100 katman ve toplam 10.000 nokta yönetebilirsiniz.
-- Leaflet ve OpenStreetMap üzerinde noktaları arayın, düzenleyin veya silin. Katmandaki başlıkları topluca numaralandırın ve açıklamaları güncelleyin.
-- Katmanları gösterip gizleyin ve yalnızca görünür katmanları KML olarak indirin.
-- Projeyi WordPress’te kaydedin. Haritayı bir sayfada göstermek için panelin verdiği kısa kodu kullanın. Örneğin proje kimliği 123 ise `[ebgr_map id="123"]` yazın.
-
-**Yayımlamadan önce** görünür katmanların açıklamalarını ve iletişim bilgilerini kontrol edin. Ziyaretçiler bu bilgileri de görebilir.
-
-### Harita Yöneticisi için geliştirme önerileri
-
-Aşağıdaki özellikler 8.0.3 sürümünde yer almıyor. Yoğun haritaları daha okunaklı kılmak ve bölgesel karşılaştırmayı kolaylaştırmak için değerlendiriliyor.
-
-- Pin boyutu ve saydamlık ayarları
-- Yakınlaştırma düzeyine göre otomatik pin gruplandırma
-- Nokta yoğunluğu için ısı haritası ve tam ekran görünüm
-- Konuma göre gerçek sıralama verilerini otomatik alma ve mahalle bazında karşılaştırma
-
-## 📍 Pin Oluşturucu
-
-1. **İşletme** — Projeyi müşteri grubuna ekleyin. İşletme bilgilerini ve sektörü girip anahtar kelime önerileri alın ve başlıklar oluşturun.
-2. **Konum ve dağılım** — Haritada bölgeyi seçin. Önizlemede merkez koordinatlarını, yarıçapı ve diğer projelerle olası çakışmaları kontrol edin.
-3. **Pin ve görünüm** — Pin görünümünü ayarlayın. Dışa aktarmadan önce toplam alanı (km²), analiz noktası sayısını ve kaç dosya oluşacağını kontrol edin.
-
-Aynı işletme için başka bir bölge planlarken **Yeni katman için kopyala** seçeneğini kullanın. Müşteri grupları projeleri düzenler ve erişim yetkilerini değiştirmez.
-
-### Çok merkezli dağılım ve katman kontrolü
-
-- **Bölge seçimi** — İl veya ilçe arayın ya da 81 il listesinden hızlı seçim yapın. Merkezler yaklaşık olduğu için konumu haritada kontrol edin. Haritaya tıklayarak merkezi değiştirebilirsiniz.
-- **Nokta paylaşımı** — Ana merkez dahil en fazla 20 merkez seçebilirsiniz. Toplam nokta sayısı merkezler arasında eşit paylaştırılır. Örneğin 2.000 noktalı bir projede dört merkezin her birine 500 nokta düşer.
-- **Çakışma kontrolü** — Minimum mesafeyi ve kontrol edilecek katmanları seçin. Önizlemede çakışma görünürse **Çakışmaları gider** düğmesini kullanıp sonucu yeniden kontrol edin.
-- **Veri aktarımı** — Projenin JSON yedeğini alın. Eski CSV dosyalarını Google My Maps için WKT biçimine dönüştürebilir, dosyadaki başlık ve bilgileri koruyabilirsiniz.
-
-## 🎬 Ürün Tanıtımı
-
-[EBGeoRank PRO — Resmî web sitesi ve ürün tanıtımı](https://www.ebportfolyo.com/)
+1. Lisansınızı oluşturun.
+2. Resmî indirme merkezinden ZIP dosyasını indirin.
+3. WordPress yönetim panelinden eklentiyi yükleyin.
+4. Eklentiyi etkinleştirin.
+5. Alan adınıza özel lisans anahtarınızı girin.
+6. EBGeoRank PRO → İşletmelerim bölümünden bir proje seçin veya yeni bir işletme oluşturun.
 
 <a id="surumler"></a>
 ## 📦 Sürüm Geçmişi / Changelog
+
+### v8.0.4 — Geotag Studio
+
+- Yazar, telif, ortak başlık ve açıklama alanları eklendi. Fotoğraf kartındaki özel metinler önceliklidir.
+- İşletme adının yazım biçimi korunur. Etiket sınırı 6’dan 30’a çıkarıldı.
+- Kaynak JPEG başlığı, açıklaması, etiketleri, yazarı ve telif bilgileri isteğe bağlı korunabilir. GPS ve tarih ayrı ayarlanır.
+
+<details>
+<summary>Önceki sürümleri göster</summary>
 
 ### v8.0.3 — WordPress yönetim menüsü
 
@@ -225,62 +272,35 @@ Aynı işletme için başka bir bölge planlarken **Yeni katman için kopyala** 
 ### v5.1.1
 - Önceki yayımlanan sürüm; ayrıntılı değişiklik notları mevcut değil.
 
-## 👥 Kimler Kullanabilir?
+</details>
 
-- SEO uzmanları
-- Dijital pazarlama ajansları
-- Reklam ajansları
-- WordPress geliştiricileri
-- Web tasarımcıları
-- Freelance çalışanlar
-- Yerel işletmeler
-- Kurumsal firmalar
+<a id="yol-haritasi"></a>
+## Yol haritası
 
-## 🎁 7 Gün Ücretsiz Deneyin
+### Harita Yöneticisi için geliştirme önerileri
 
-EBGeoRank PRO'yu satın almadan önce kendi WordPress sitenizde deneyimlemek için ücretsiz deneme lisansı talep edebilirsiniz.
+Aşağıdaki özellikler 8.0.4 sürümünde yer almıyor. Yoğun haritaları daha okunaklı kılmak ve bölgesel karşılaştırmayı kolaylaştırmak için değerlendiriliyor.
 
-- Kredi kartı gerekmez.
-- Satın alma zorunluluğu yoktur.
-- Alan adına özel deneme lisansı.
-- Otomatik ücretlendirme yoktur.
-
-<a id="lisans-paketleri"></a>
-## 💳 Lisans Paketleri
-
-> **En düşük aylık maliyet · 5 ay**
->
-> Aylık **1.100 TL**’ye denk gelir. Beş kez tek aylık lisans almaya göre toplam **2.000 TL** tasarruf edersiniz.
-
-| Lisans süresi | Paket fiyatı | Aylık ortalama | Toplam tasarruf |
-| :--- | ---: | ---: | ---: |
-| 1 ay | 1.500 TL | 1.500 TL | — |
-| 2 ay | 2.750 TL | 1.375 TL | 250 TL |
-| 3 ay | 3.750 TL | 1.250 TL | 750 TL |
-| 4 ay | 4.750 TL | 1.187,50 TL | 1.250 TL |
-| **5 ay** | **5.500 TL** | **1.100 TL** | **2.000 TL** |
-
-Aylık ortalama, paket fiyatının kullanım süresine bölünmesiyle hesaplanır. Tasarruf hesabında tek aylık lisansın **1.500 TL** olan fiyatı esas alınır.
-
-[**Güncel lisans seçeneklerini inceleyin →**](https://www.ebportfolyo.com/) · [İndirme merkezi](https://www.ebportfolyo.com/georank-indir/)
-
-## ⚙️ Kurulum
-
-1. Lisansınızı oluşturun.
-2. Resmî indirme merkezinden ZIP dosyasını indirin.
-3. WordPress yönetim panelinden eklentiyi yükleyin.
-4. Eklentiyi etkinleştirin.
-5. Alan adınıza özel lisans anahtarınızı girin.
-6. EBGeoRank PRO → İşletmelerim bölümünden bir proje seçin veya yeni bir işletme oluşturun.
+- Harita Yöneticisi’nde içe aktarılan pinlerin boyutunu ve saydamlığını ayarlama
+- Yakınlaştırma düzeyine göre otomatik pin gruplandırma
+- Nokta yoğunluğu için ısı haritası ve tam ekran görünüm
+- Konuma göre gerçek sıralama verilerini otomatik alma ve mahalle bazında karşılaştırma
 
 <a id="english"></a>
 ## 🌐 English Overview
 
 EBGeoRank PRO is a commercial WordPress plugin developed by EB Portfolyo for local SEO management, service area planning, manual ranking records, competitor tracking and client reporting.
 
+[Start a 7-day trial](https://www.ebportfolyo.com/georank-indir/#georank-trial) · [Compare license terms](https://www.ebportfolyo.com/?eb_sayfa=georank-pro#gr-prices)
+
+**New in 8.0.4** — Set a custom author and copyright notice, apply shared titles and descriptions, or override them per photo. Keep supported JPEG text fields and use up to 30 keywords per image. GPS and date settings remain separate.
+
+<details>
+<summary>Explore the features and export options</summary>
+
 ### Key Features
 
-- Version 8.0.3 includes the EBGeoRank PRO branding and a dedicated animated WordPress menu icon.
+- Version 8.0.3 introduced the EBGeoRank PRO branding and a dedicated animated WordPress menu icon.
 - The SEO hub includes 15 tools and 6 shortcuts for reviews, listing checks, manual visibility metrics, HTML and robots.txt analysis, and LocalBusiness JSON-LD.
 - Geotag Studio prepares JPEG metadata, optional WebP copies, map exports and image sitemaps in the browser. Confirm suggested locations before export.
 
@@ -306,12 +326,14 @@ EBGeoRank PRO is a commercial WordPress plugin developed by EB Portfolyo for loc
 
 A 7-day free trial is available upon request.
 
+</details>
+
 ## ⚠️ Important Information
 
 Haritalandırma noktaları şematik analiz noktalarıdır. Gerçek işletme adresleri değildir. Sıralama kayıtları manuel ölçüm verileriyle çalışır. Google sıralama artışı garanti edilmez.
 
 ## 🔗 Resmî Bağlantılar
-
+- [EBGeoRank PRO ürün sayfası](https://www.ebportfolyo.com/?eb_sayfa=georank-pro)
 - [EB Portfolyo Web Sitesi](https://www.ebportfolyo.com/)
 - [EBGeoRank PRO İndirme Merkezi](https://www.ebportfolyo.com/georank-indir/)
 - [WhatsApp İletişim](https://wa.me/905432525677)
@@ -337,3 +359,13 @@ Bu GitHub deposu ürün tanıtımı ve dokümantasyon amacıyla oluşturulmuştu
 © 2026 EB Portfolyo.
 
 **EBGeoRank PRO — Local SEO Intelligence**
+
+<details>
+<summary>Logo ve simge dosyaları</summary>
+
+| Eklenti simgesi | Yönetim menüsü | Yatay logo |
+| :---: | :---: | :---: |
+| <img src="./assets/ebgeorank/icon.gif" width="72" alt="Kare EBGeoRank işareti"> | <img src="./assets/ebgeorank/menu.gif" width="20" alt="Menü simgesi"> | <img src="./assets/ebgeorank/logo.png" width="225" alt="EBGeoRank PRO sabit logo"> |
+| [256 × 256 GIF](assets/ebgeorank/icon.gif) | [20 × 20 GIF](assets/ebgeorank/menu.gif) | [Hareketli GIF](assets/ebgeorank/logo.gif) · [Sabit PNG](assets/ebgeorank/logo.png) |
+
+</details>
