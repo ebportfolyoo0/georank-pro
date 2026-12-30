@@ -4,7 +4,7 @@
 
 # EBGeoRank PRO
 
-![Sürüm](https://img.shields.io/badge/Sürüm-8.0.4-145BE8)
+![Sürüm](https://img.shields.io/badge/Sürüm-10.0.0-145BE8)
 ![WordPress](https://img.shields.io/badge/WordPress-5.8%2B-21759B)
 ![PHP](https://img.shields.io/badge/PHP-7.4%2B-55539A)
 ![Lisans](https://img.shields.io/badge/Lisans-Ticari-EF7023)
@@ -13,7 +13,21 @@
 
 [**7 gün ücretsiz dene →**](https://www.ebportfolyo.com/georank-indir/#georank-trial) · [Ürünü incele](https://www.ebportfolyo.com/?eb_sayfa=georank-pro) · [Lisans satın al](https://www.ebportfolyo.com/?eb_sayfa=georank-pro#gr-prices) · [English](#english)
 
-[Harita Yöneticisi](#harita-yöneticisi) · [Geotag Studio](#geotag-studio) · [SEO araçları](#seo-araclari) · [Fiyatlar](#lisans-paketleri) · [Sürümler](#surumler) · [Yol haritası](#yol-haritasi)
+[GeoGrid Harita](#geogrid) · [Harita Yöneticisi](#harita-yöneticisi) · [Geotag Studio](#geotag-studio) · [SEO araçları](#seo-araclari) · [Fiyatlar](#lisans-paketleri) · [Sürümler](#surumler) · [Yol haritası](#yol-haritasi)
+
+<a id="geogrid"></a>
+## v10.0.0 ile GeoGrid Harita
+
+**Hangi mahallelerde ilk 5’tesiniz?** WordPress panelinde bir işletme ve arama kelimesi seçin. Farklı konumlarda gözlemlediğiniz sıralamaları haritaya işleyin. Aynı ayarlarla ikinci ölçümü kaydettiğinizde iki haritayı yan yana inceleyebilirsiniz.
+
+| Adım | Yapabilecekleriniz |
+| --- | --- |
+| Haritayı hazırlayın | 3×3, 5×5, 7×7, 9×9, 15×15 veya 21×21 ızgara seçin. Nokta aralığını 0,1–10 km arasında ayarlayın. |
+| Sonuçları girin | En fazla 441 noktaya tek tek veya toplu sıra girin. Mahalleleri ve ilk üçteki rakipleri elle ekleyin. |
+| Değişimi izleyin | Aynı işletme, kelime, merkez, ızgara ve aralıkla kaydedilen ölçümlerde yükselen ve gerileyen noktaları görün. İlk 5 oranı yalnızca ölçülen noktalar üzerinden hesaplanır. |
+| Raporu paylaşın | Müşteri logosu ekleyip tarayıcıdan PDF kaydedin. İsterseniz kayıt sırasında onay vererek e-postayla metin özeti gönderin. |
+
+GeoGrid ücretli sıralama API’si gerektirmez. Google sıralamalarını otomatik sorgulamaz. Örnek görünüm temsili veriler içerir ve ölçüm olarak kaydedilemez. Harita zemini OpenStreetMap üzerinden yüklenir.
 
 ## Hangi iş için hangi araç?
 
@@ -183,6 +197,13 @@ Aylık ortalama, paket fiyatının kullanım süresine bölünmesiyle hesaplanı
 <a id="surumler"></a>
 ## 📦 Sürüm Geçmişi / Changelog
 
+### v10.0.0 — GeoGrid Harita ve raporlama
+
+- Tam ekran GeoGrid, gece ve gündüz görünümü, daraltılabilir menü ve ölçüm ilerleme çubuğu eklendi.
+- Manuel sıralama kayıtlarına mahalle ve rakip alanları, ilk 5 grafiği, yan yana karşılaştırma ve bölgesel öneriler eklendi.
+- Logolu PDF çıktısı ve isteğe bağlı e-posta özeti eklendi.
+- 9.x sürümündeki ücretli sorgular ve haftalık otomatik taramalar kaldırıldı. Güncelleme sırasında bekleyen işler silinir. Tamamlanmış taramalar arşivde korunur.
+
 ### v8.0.4 — Geotag Studio
 
 - Yazar, telif, ortak başlık ve açıklama alanları eklendi. Fotoğraf kartındaki özel metinler önceliklidir.
@@ -279,12 +300,12 @@ Aylık ortalama, paket fiyatının kullanım süresine bölünmesiyle hesaplanı
 
 ### Harita Yöneticisi için geliştirme önerileri
 
-Aşağıdaki özellikler 8.0.4 sürümünde yer almıyor. Yoğun haritaları daha okunaklı kılmak ve bölgesel karşılaştırmayı kolaylaştırmak için değerlendiriliyor.
+Aşağıdaki maddeler gelecek sürümler için değerlendiriliyor.
 
 - Harita Yöneticisi’nde içe aktarılan pinlerin boyutunu ve saydamlığını ayarlama
 - Yakınlaştırma düzeyine göre otomatik pin gruplandırma
-- Nokta yoğunluğu için ısı haritası ve tam ekran görünüm
-- Konuma göre gerçek sıralama verilerini otomatik alma ve mahalle bazında karşılaştırma
+- Nokta yoğunluğu için ısı haritası
+- Koordinatlardan mahalle adını otomatik belirleme
 
 <a id="english"></a>
 ## 🌐 English Overview
@@ -293,7 +314,9 @@ EBGeoRank PRO is a commercial WordPress plugin developed by EB Portfolyo for loc
 
 [Start a 7-day trial](https://www.ebportfolyo.com/georank-indir/#georank-trial) · [Compare license terms](https://www.ebportfolyo.com/?eb_sayfa=georank-pro#gr-prices)
 
-**New in 8.0.4** — Set a custom author and copyright notice, apply shared titles and descriptions, or override them per photo. Keep supported JPEG text fields and use up to 30 keywords per image. GPS and date settings remain separate.
+**New in 10.0.0** — Enter rankings manually at up to 441 locations, individually or in bulk. Compare matching grids side by side, track the share of measured locations in the top five and record neighborhoods and competitors. Add a client logo, print to PDF or send an optional email summary. The dashboard includes a collapsible menu, dark mode and a full-screen grid. No paid ranking API is required. The plugin does not fetch Google rankings automatically. Demo values cannot be saved as measurements.
+
+**Geotag Studio in 8.0.4** — Set a custom author and copyright notice, apply shared titles and descriptions, or override them per photo. Keep supported JPEG text fields and use up to 30 keywords per image. GPS and date settings remain separate.
 
 <details>
 <summary>Explore the features and export options</summary>
